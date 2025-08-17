@@ -1,0 +1,95 @@
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities { 
+  html {
+  scroll-behavior: smooth;
+}
+
+}
+
+@layer components {
+  .containerBox {
+    @apply py-14 px-16 max-xs:px-6 max-mobile:px-4;
+  }
+
+  .containerBox h4,
+  .containerBox h5{
+    @apply max-mobile:text-base;
+  }
+
+   header ul li {
+    @apply !relative ; 
+  }
+
+  header ul li::before{
+    @apply content-[''] rounded-lg -z-10 absolute w-full h-full top-0 left-0 bg-mainColor scale-0 duration-700;
+  }
+  header ul li:hover::before{
+    @apply scale-100;
+  }
+  .heading1{
+    @apply text-5xl uppercase font-extrabold text-center relative max-sm:text-[40px] max-xs:text-3xl max-mobile:text-xl;
+  }
+
+  .heading2{
+    @apply pb-8 text-3xl uppercase font-semibold text-center max-sm:text-2xl max-mobile:text-[18px] max-mobile:pb-2;
+  }
+
+  .titleBg {
+    @apply absolute left-1/2 top-[-15px] -translate-x-1/2 font-extrabold text-white9 text-[100px] max-sm:text-7xl max-xs:text-[55px] max-mobile:text-[35px];
+  }
+
+  .experienceWork .box {
+    @apply flex gap-4 mb-8;
+  }
+
+  .experienceWork .box h4 {
+    @apply text-lg font-semibold uppercase max-mobile:text-base;
+  }
+
+  .experienceWork .box h4 span {
+    @apply text-base text-white6;
+  }
+
+  .experienceWork .box p {
+    @apply text-white6 text-justify indent-[40px];
+  }
+
+  .experienceWork .box .icon {
+    @apply text-white bg-white6 flex justify-center items-center rounded-full !w-[40px] !h-[40px] relative duration-500 transition-all;
+  }
+
+  .experienceWork .box .icon::after {
+    content: "";
+    @apply absolute bg-white6 h-full w-[2px] -bottom-full;
+  }
+
+  .experienceWork .box:hover .icon,
+  .experienceWork .box:hover .icon::after {
+    @apply bg-mainColor;
+  }
+
+  .portfolioBtnRow button {
+    @apply py-2 px-8 bg-transparent border-2 border-white font-semibold text-white rounded-lg max-md:px-4 max-md:py-1 max-xs:px-2;
+  }
+
+  button.activeFilterBtn {
+    @apply bg-mainColor;
+  }
+
+  .contactForm form input,
+  .contactForm form textarea {
+    @apply w-full px-3 py-0 rounded-lg h-[45px] outline-none border-0 font-semibold bg-zinc-800;
+  }
+
+  .contactForm form textarea {
+    @apply h-[150px] p-4;
+  }
+
+  .contactForm form ::placeholder{
+    @apply text-white6 uppercase;
+  }
+}
