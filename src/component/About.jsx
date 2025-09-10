@@ -19,6 +19,10 @@ import framerMotion from "../assets/skill/framerMotion.webp";
 import github from "../assets/skill/github.webp";
 import gsap from "../assets/skill/gsap.webp";
 import swiper from "../assets/skill/swiper.webp";
+import node from "../assets/skill/node.png";
+import express from "../assets/skill/express.png";
+import mdb from "../assets/skill/mdb.png";
+
 function About() {
   let skills = [
     { id: 0, url: html, label: "HTML" },
@@ -31,13 +35,16 @@ function About() {
     { id: 7, url: github, label: "Github" },
     { id: 8, url: gsap, label: "Gsap" },
     { id: 9, url: swiper, label: "Swiper" },
+    { id: 10, url: node, label: "Node" },
+    { id: 11, url: express, label: "Express" },
+    { id: 12, url: mdb, label: "Mongo Db" },
   ];
 
   let exprerienceArr = [
     {
       id: 0,
       exp: "Fresher",
-      det: "I am a fresher passionate about full-stack development and design. I have learned skills like HTML, CSS, JavaScript, React, Next.js, TailwindCSS, SwiperJS, Framer Motion, and GSAP. I am excited to bring my creativity and problem-solving skills to real projects while building modern, responsive, and dynamic web applications.",
+      det: "I am a fresher passionate about full-stack development and design. I have learned skills like HTML, CSS, JavaScript, React, Next.js, TailwindCSS, Node, Express, MongoDb, SwiperJS, Framer Motion, and GSAP. I am excited to bring my creativity and problem-solving skills to real projects while building modern, responsive, and dynamic web applications.",
     },
   ];
 

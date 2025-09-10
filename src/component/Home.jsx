@@ -36,7 +36,8 @@ function Home() {
           skilled in building modern, scalable, and responsive web applications.
           I specialize in creating seamless user experiences using
           <strong className="px-2">
-            HTML, CSS, JavaScript, React, Next.js, and TailwindCSS
+            HTML, CSS, JavaScript, React, Next.js, and TailwindCSS Node,
+            Express, MongoDb,,
           </strong>
           . I also integrate libraries like
           <strong>SwiperJS, Framer Motion, and GSAP</strong> to bring engaging
@@ -45,13 +46,6 @@ function Home() {
             pixel-perfect, high-performing, and responsive websites
           </span>
           that deliver smooth functionality across all devices.
-          {/* Hi, I'm a passionate Front-End Developer skilled in creating visually
-          stunning and responsive websites. I specialize in crafting seamless
-          user experiences using HTML, CSS, JavaScript, and frameworks like
-          React, TailwindCSS, Bootstrap, and SwiperJS. With tools like Framer
-          Motion and GSAP, I add dynamic animations, bringing designs to life.
-          My focus is on building pixel-perfect, responsive interfaces that not
-          only look great but also perform flawlessly across all devices. */}
         </motion.p>
 
         <motion.div
